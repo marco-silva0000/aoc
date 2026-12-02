@@ -1,5 +1,6 @@
 [workspace]
 members = [
+    "aoc26_2",
     "day-*",
 ]
 default-members = ["day-*"]
